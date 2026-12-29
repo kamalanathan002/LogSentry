@@ -49,3 +49,18 @@
 INVALID LOG ENTRY
 2026-12-28 invalid_format username=unknown
 2026-12-28 09:49:55 username=user1 ip=192.168.1.59 status=FAILED
+2026-12-28 09:00:00 username=admin ip=192.168.1.99 status=FAILED
+2026-12-28 09:15:00 username=admin ip=192.168.1.99 status=FAILED
+2026-12-28 09:30:00 username=admin ip=192.168.1.99 status=FAILED
+2026-12-28 09:45:00 username=admin ip=192.168.1.99 status=FAILED
+2026-12-28 10:00:00 username=admin ip=192.168.1.99 status=FAILED
+2026-12-28 09:50:10 username=admin ip=203.0.113.45 status=FAILED
+2026-12-28 09:50:20 username=admin ip=203.0.113.45 status=FAILED
+2026-12-28 09:50:32 username=admin ip=203.0.113.45 status=FAILED
+2026-12-28 09:50:41 username=admin ip=203.0.113.45 status=FAILED
+2026-12-28 09:50:53 username=admin ip=203.0.113.45 status=FAILED
+2026-12-28 09:51:05 username=admin ip=203.0.113.45 status=FAILED
+2026-12-28 09:52:00 username=alice ip=198.51.100.77 status=FAILED
+2026-12-28 09:52:15 username=bob ip=198.51.100.77 status=FAILED
+2026-12-28 09:52:30 username=charlie ip=198.51.100.77 status=FAILED
+2026-12-28 09:52:45 username=eve ip=198.51.100.77 status=FAILED
